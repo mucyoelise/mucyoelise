@@ -76,7 +76,6 @@ Learn → Build → Test → Reflect → Share
 
 <div align="center">
 
-<a href="https://github.com/mucyoelise">GitHub</a> ·
 <a href="https://linkedin.com/in/elise-mucyo/">LinkedIn</a> ·
 <a href="https://elisemucyo.teclk.com">elisemucyo.teclk.com</a> ·
 <a href="mailto:elisemcyo@gmail.com">elisemcyo@gmail.com</a> ·
